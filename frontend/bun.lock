@@ -5,7 +5,7 @@
     "": {
       "name": "relayyy",
       "dependencies": {
-        "@expo/ui": "~58.2.0",
+        "@expo/ui": "~59.0.4",
         "expo": "~58.1.4",
         "expo-constants": "~58.0.16",
         "expo-device": "~58.0.5",
@@ -284,7 +284,7 @@
 
     "@expo/sudo-prompt": ["@expo/sudo-prompt@9.3.2", "", {}, "sha512-HHQigo3rQWKMDzYDLkubN5WQOYXJJE2eNqIQC2axC2iO3mHdwnIR7FgZVvHWtBwAdzBgAP0ECp8KqS8TiMKvgw=="],
 
-    "@expo/ui": ["@expo/ui@58.2.0", "", { "dependencies": { "sf-symbols-typescript": "^2.1.0" }, "peerDependencies": { "@babel/core": "*", "expo": "*", "react": "*", "react-dom": "*", "react-native": "*", "react-native-worklets": "*" }, "optionalPeers": ["@babel/core", "react-dom", "react-native-worklets"] }, "sha512-E+i1jPaEV/6GrM6ttL1ycv6XM1u07xok/Al6FlQoaXcMSXRzpOlyh2G5zn7HLltdnFwv4o/Nctx3Y4lDUTa8Vw=="],
+    "@expo/ui": ["@expo/ui@59.0.4", "", { "dependencies": { "sf-symbols-typescript": "^2.1.0" }, "peerDependencies": { "@babel/core": "*", "expo": "*", "react": "*", "react-dom": "*", "react-native": "*", "react-native-web": "*", "react-native-worklets": "*" }, "optionalPeers": ["@babel/core", "react-dom", "react-native-web", "react-native-worklets"] }, "sha512-Ttf+oSZiVAtPClEu1SYXKhYULM1F0lpGxPIFl6WdI0ycE6MrTdupgfDiEBjg2kiF/bQkLY5QTGI9wZ56WCY72g=="],
 
     "@expo/ws-tunnel": ["@expo/ws-tunnel@2.1.2", "", { "dependencies": { "2g": "^1.0.1", "fetch-nodeshim": "^0.4.12" }, "peerDependencies": { "ws": "^8.0.0" } }, "sha512-rL1m6Foo2nsgjT2FTXGJv29ctNopCfNxiP1TRntI4ZJt2+CVAi4S91+9eRHyoBdp/0sAM9XGFEt5poVaiHPziQ=="],
 
